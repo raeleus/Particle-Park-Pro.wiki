@@ -14,11 +14,11 @@ Next, you must determine how this particle effect is going to describe an action
 
 ## The components of a particle effect
 
-Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters are made up of properties which describe the behavior of the emitter and its particles.
+Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles. For the remainder of this tutorial, we'll use the Classic view of the editor.
 
 ### Emitters
 
-
+Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list. The order of the 
 
 ### Emitter Properties
 
