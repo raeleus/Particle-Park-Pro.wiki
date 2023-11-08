@@ -2,9 +2,15 @@ Learn how to create a basic particle effect by following this guide!
 
 ## What makes a good particle effect?
 
-It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're gonna see a slowdown on tiny devices. A successful particle effect can achieve its visual objective with a minimal amount of particles.
+It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're gonna see a slowdown on tiny devices. A successful particle effect can achieve its visual objective with a minimal amount of particles. Ask yourself the following questions:
 
 ### Does it have to be a particle effect?
+
+Particle effects have the benefit of being randomly generated. No two runs of an effect are going to look exactly the same. For some games that's ideal. If you can get away with just using a sprite or an animation, however, you'll save yourself a few draw calls. In fact, if you're hand drawing an animation frame by frame you can realize some impressive visuals impossible to replicate with particles. Plus, some games just don't look good with particles. The artistic styles don't match.
+
+### What story is the particle effect going to tell?
+
+Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before". Each effect tells a story. Avoid making particles just for "juice".
 
 ## The components of a particle effect
 
