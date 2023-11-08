@@ -4,6 +4,8 @@ Particle Park Pro is the modernized replacement for the official libGDX Particle
 
 ## What is a particle effect?
 
+The particle effect system in libGDX uses a combination of sprites, OpenGL, and a basic physics model to create visual effects to be used in your games. These can range from flames and fireworks to cinematic rain drops and smoke.
+
 ## How to run Particle Park Pro
 
 ## How to create a particle effect
