@@ -14,9 +14,12 @@ Particle Park Pro is a JAR executable file.
 * From the commandline, you can call `java -jar particleparkpro.jar`.
 * Alternatively, you may double click the jar file if you have your JAVA_HOME variable set correctly in your system settings.
 
-Mac users may have difficulty saving/opening files because of security settings in the OS
+Mac users may have difficulty saving/opening files because of security settings in the OS. If you are getting an error message "operation not permitted", please try the following:
 
-* 
+* Open the `/usr/bin` folder in Finder.
+* Locate java and keytool.
+* Open System Preferences >> Security & Privacy >> Full Disk Access2.
+* Drag java and keytool from the Finder window and drop it on the App list.
 
 ## How to create a particle effect
 
