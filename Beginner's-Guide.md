@@ -12,15 +12,17 @@ Particle effects have the benefit of being randomly generated. No two runs of an
 
 Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before". Each effect tells a story. Avoid making particles just for "juice". Sure, your game might benefit from the added pop, but the player might just interpret this as distracting trash.
 
-## Classic and Wizard Views
+## Classic and Wizard Modes
 
-When you start Particle Park Pro, you are presented with an option 
+When you start Particle Park Pro, you are presented with options for Classic and Wizard modes. Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Particle Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
 
-## Preview
+Wizard mode takes a different approach. The preview takes the main focus at the top while the rest of the panels can be paged through the carousel at the bottom. This is useful for maximizing the available space and presenting the workflow in a step by step fashion.
+
+## Controlling the preview
 
 ## The components of a particle effect
 
-Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles. For the remainder of this tutorial, we'll use the Classic view of the editor.
+Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles. For the remainder of this tutorial, we'll use the Classic mode of the editor.
 
 ### Emitters
 
