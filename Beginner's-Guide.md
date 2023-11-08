@@ -20,6 +20,10 @@ Wizard mode takes a different approach. The preview takes the main focus at the 
 
 ## Controlling the preview
 
+The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out.
+
+Right click repositions the effect. Not all effects are continuous. Right click restarts the effect. You can hold right click to keep the effect repeating.
+
 ## The components of a particle effect
 
 Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles. For the remainder of this tutorial, we'll use the Classic mode of the editor.
