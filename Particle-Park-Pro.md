@@ -24,6 +24,12 @@ Mac users may have difficulty saving/opening files because of security settings 
 
 ## How to create a particle effect
 
+Particle effects are comprised of images and rules that dictate the behavior of the particle effect.
+
 ### Creating your first particle
 
+See the Beginner's Guide on how to create a basic particle effect.
+
 ### Particles In-Depth
+
+See the In-Depth Guide to learn all the aspects of Particle Park Pro
