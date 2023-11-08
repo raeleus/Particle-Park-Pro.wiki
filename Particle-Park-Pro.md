@@ -8,6 +8,16 @@ The particle effect system in libGDX uses a combination of sprites, OpenGL, and 
 
 ## How to run Particle Park Pro
 
+Particle Park Pro is a JAR executable file.
+
+* Ensure that you have the latest version of Java installed on your computer. See the [Bellsoft JDK](https://bell-sw.com/pages/downloads/#jdk-17-lts).
+* From the commandline, you can call `java -jar particleparkpro.jar`.
+* Alternatively, you may double click the jar file if you have your JAVA_HOME variable set correctly in your system settings.
+
+Mac users may have difficulty saving/opening files because of security settings in the OS
+
+* 
+
 ## How to create a particle effect
 
 ### Creating your first particle
