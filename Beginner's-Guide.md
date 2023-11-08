@@ -10,7 +10,7 @@ Particle effects have the benefit of being randomly generated. No two runs of an
 
 ### What story is the particle effect going to tell?
 
-Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before". Each effect tells a story. Avoid making particles just for "juice".
+Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before". Each effect tells a story. Avoid making particles just for "juice". Sure, your game might benefit from the added pop, but the player might just interpret this as distracting trash.
 
 ## The components of a particle effect
 
