@@ -12,15 +12,23 @@ Particle effects have the benefit of being randomly generated. No two runs of an
 
 Next, you must determine how this particle effect is going to describe an action happening on screen. This is the difference between "a fish flopping into the water" versus "the fish thrusting itself into the big drink with a ferocity unlike anything you've seen before". Each effect tells a story. Avoid making particles just for "juice". Sure, your game might benefit from the added pop, but the player might just interpret this as distracting trash.
 
+## Classic and Wizard Views
+
+When you start Particle Park Pro, you are presented with an option 
+
+## Preview
+
 ## The components of a particle effect
 
 Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles. For the remainder of this tutorial, we'll use the Classic view of the editor.
 
 ### Emitters
 
-Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list. The order of the 
+Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list. The order of the emitters is important. The emitters at the top of the list are drawn first and those on the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete, select an emitter and click the delete button or simply drag it off of the list.
 
 ### Emitter Properties
+
+The emitter properties are shown in the The emitter properties describe the behavior and appearance of 
 
 ## Choosing the right images
 
