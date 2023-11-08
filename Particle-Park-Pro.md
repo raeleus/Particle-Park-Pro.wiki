@@ -17,9 +17,10 @@ Particle Park Pro is a JAR executable file.
 Mac users may have difficulty saving/opening files because of security settings in the OS. If you are getting an error message "operation not permitted", please try the following:
 
 * Open the `/usr/bin` folder in Finder.
-* Locate java and keytool.
+* Locate java.
 * Open System Preferences >> Security & Privacy >> Full Disk Access2.
 * Drag java and keytool from the Finder window and drop it on the App list.
+* See the [Stackoverflow solution](https://stackoverflow.com/a/64919398/6149419) for more details.
 
 ## How to create a particle effect
 
