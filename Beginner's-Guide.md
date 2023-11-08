@@ -14,7 +14,11 @@ Next, you must determine how this particle effect is going to describe an action
 
 ## The components of a particle effect
 
+Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters are made up of properties which describe the behavior of the emitter and its particles.
+
 ### Emitters
+
+
 
 ### Emitter Properties
 
