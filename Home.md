@@ -28,7 +28,7 @@ Particle effects are comprised of images and rules that dictate the behavior of 
 
 ### Creating your first particle
 
-See the Beginner's Guide on how to create a basic particle effect.
+See the [Beginner's Guide](https://github.com/raeleus/Particle-Park-Pro/wiki/Beginner's-Guide) on how to create a basic particle effect.
 
 ### Particles In-Depth
 
