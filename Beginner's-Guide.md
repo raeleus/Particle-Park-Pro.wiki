@@ -22,7 +22,7 @@ Wizard mode takes a different approach. The preview takes the main focus at the 
 
 The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out.
 
-Right click repositions the effect. Not all effects are continuous. Right click restarts the effect. You can hold right click to keep the effect repeating.
+Right click repositions the effect. Not all effects are continuous. Right click restarts the effect. You can hold right click to repeat the effect.
 
 ## The components of a particle effect
 
