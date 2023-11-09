@@ -18,19 +18,23 @@ When you start Particle Park Pro, you are presented with options for Classic and
 
 Wizard mode takes a different approach. The preview takes the main focus at the top while the rest of the panels can be paged through the carousel at the bottom. This is useful for maximizing the available space and presenting the workflow in a step by step fashion.
 
+You can switch between these modes at any time by clicking the home button, then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open Particle Park Pro.
+
 ## Controlling the preview
+
+For the remainder of this tutorial, we'll use the Classic mode of the editor.
 
 The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out.
 
-Right click repositions the effect. Not all effects are continuous. Right click restarts the effect. You can hold right click to repeat the effect.
+Right click repositions the effect. Keep in mind that not all emitters are continuous. You'll have to right click to restart the effect. You can hold right click to repeat the effect.
 
 ## The components of a particle effect
 
-Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles. For the remainder of this tutorial, we'll use the Classic mode of the editor.
+Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles.
 
 ### Emitters
 
-Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list. The order of the emitters is important. The emitters at the top of the list are drawn first and those on the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete, select an emitter and click the delete button or simply drag it off of the list.
+Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list. The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete, select an emitter and click the delete button or simply drag it off of the list.
 
 ### Emitter Properties
 
