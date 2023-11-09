@@ -46,7 +46,9 @@ The emitter properties are shown on the right side. These describe the behavior 
 
 One particular emitter property to note is the images property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided to get a better idea.
 
-Keep in mind that if your game uses pre-multiplied alpha for rendering, you need to use pre-multiplied alpha images. That's why there is an option to include a PMA default. However, this is usually handled by your [TexturePacker. See the TexturePacker](https://libgdx.com/wiki/tools/texture-packer#settings) settings for more details
+Keep in mind that if your game uses pre-multiplied alpha for rendering, you need to use pre-multiplied alpha images. That's why there is an option to include a PMA default. However, this is usually handled by your TexturePacker and you can safely ignore this. See the [TexturePacker settings](https://libgdx.com/wiki/tools/texture-packer#settings) for more details.
+
+
 
 #### Spawning particles
 
