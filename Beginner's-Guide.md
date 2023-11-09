@@ -40,14 +40,12 @@ Particle Park Pro lists the emitters of the effect in the top left of the interf
 
 ### Emitter Properties
 
-The emitter properties are shown in the The emitter properties describe the behavior and appearance of 
+The emitter properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates.
 
-## Choosing the right images
+#### Choosing the right images
 
 One particular emitter property to note
 
-## Spawning particles
-
-## Emitter properties
+#### Spawning particles
 
 ## Exporting and implementing in your libGDX game
