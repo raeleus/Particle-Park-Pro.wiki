@@ -19,7 +19,7 @@ Mac users may have difficulty saving/opening files because of security settings 
 * Open the `/usr/bin` folder in Finder.
 * Locate java.
 * Open System Preferences >> Security & Privacy >> Full Disk Access.
-* Drag java and keytool from the Finder window and drop it on the App list.
+* Drag java from the Finder window and drop it on the App list.
 * See the [Stackoverflow solution](https://stackoverflow.com/a/64919398/6149419) for more details.
 
 ## How to create a particle effect
