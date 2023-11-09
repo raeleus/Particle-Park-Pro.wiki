@@ -40,7 +40,7 @@ Particle Park Pro lists the emitters of the effect in the top left of the interf
 
 ### Emitter Properties
 
-The emitter properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates.
+The emitter properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by click the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature in the emitter entirely.
 
 #### Choosing the right images
 
