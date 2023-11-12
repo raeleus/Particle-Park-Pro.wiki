@@ -62,6 +62,10 @@ The order of the emitters is important. The emitters at the top of the list are 
 
 Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by click the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
 
+#### Options
+
+Before we get into the rest of the properties.
+
 #### Choosing the right images
 
 One particular emitter property of note is the images property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
@@ -76,17 +80,21 @@ If you want to go back to the default ball image, simply click the "Default" but
 
 You have the images. Now let's control how these particles are created.
 
-"Duration" describes how long your emitter is going to emit particles. "Life" describes how long each one of those particles is going to live. Many of the proceeding options that change values over time are going to operate in the span of the emitter's duration or during the particle's life. The quick way to tell the difference is to look at the graphs for each an read the label.
+**Duration** describes how long your emitter is going to emit particles. **Life** describes how long each one of those particles is going to live. Many of the proceeding options that change values over time are going to operate in the span of the emitter's duration or during the particle's life. The quick way to tell the difference is to look at the graphs for each an read the label.
 
 These values are defined in milliseconds. So if you want an emitter to last 4 seconds, type 4000 as the duration. That would be 4 seconds every time you start the particle effect. What if you want some variety? Sometimes it'll be 2 seconds long? At other times 5 seconds? You can define a range by clicking the expand button. Enter the minimum and maximum values. A random value will be chosen between these two numbers every time you run the effect.
 
-Perhaps you don't want the emitter to start right way. Set a delay. Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
+Perhaps you don't want the emitter to start right way. Set a **Delay**. Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
 
-"Emission" sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run. But what's the meaning of this high and low? This is to change the emission value over time.
+**Emission** sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run. But what's the meaning of this high and low? This is to change the emission value over time.
 
 For example, you may want your emitter to start slow and then go fast. Set the low to 10 and the high to 100. Nothing seems to have changed yet because we haven't adjusted the graph. Low is the bottom of the graph. High is the top. The x-axis is the duration of the emitter. We want to start low, then go high. Drag the starting node down to the bottom. Create a new node by clicking the graph. Drag it to the top right.
 
-Imagine you want your emitter to start slow, go fast, then slow down again. Move the high point to the middle of the graph, then add a new node. Move that to the bottom right. It might help to position nodes if you expand the graph. Click the plus button. You get percentage labels and more space to work with. If you accidentally created an extra node, you can right click or double click the node to delete it.
+Imagine you want your emitter to start slow, go fast, then slow down again instead. Move the high point to the middle of the graph, then add a new node. Move that to the bottom right. It might easier to position nodes if you expand the graph. Click the plus button. You get percentage labels and more space to work with. If you accidentally created an extra node, you can right click or double click the node to delete it.
+
+You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
+
+Min count in is a little weird. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1. It artificially increases the particle count until it's within the range.
 
 #### Size
 
