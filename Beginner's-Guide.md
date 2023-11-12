@@ -26,11 +26,19 @@ For the remainder of this tutorial, we'll use the Classic mode of the editor.
 
 The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out. Click the reset button to restore the zoom and reset the camera position.
 
-Right click re-positions the effect. This is not the same panning the camera. Notice the flame trail.
+Right click re-positions the effect. This is not the same panning the camera. Notice the flame trail as you drag the right mouse button.
 
 The default effect plays repeatedly because the "Continuous" option is selected. For emitters that are not continuous, you'll have to right click the preview to restart. You can also hold right click to repeat the effect as if it were continuous.
 
-Click the settings button to open the preview settings. There are options to show a grid, the x/y axes, change background color, and even add a background image to show behind your particle effect. The image is resizeable. You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
+Click the settings button to open the preview settings. There are many available options:
+* Pixels per meter 
+test
+* Delta multiplier
+* Background color
+* Statistics
+* Render Grid
+* Axes
+* Shading You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
 
 ## The components of a particle effect
 
