@@ -2,7 +2,7 @@ Learn how to create a basic particle effect by following this guide!
 
 ## What makes a good particle effect?
 
-It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're going to see a slowdown on tiny devices. A successful particle effect can achieve its visual objective with a minimal amount of particles. Ask yourself the following questions:
+It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're going to see a slowdown. A successful particle effect can achieve its visual objective with a minimal amount of particles. Ask yourself the following questions:
 
 ### Does it have to be a particle effect?
 
@@ -14,7 +14,7 @@ Next, you must determine how this particle effect is going to describe an action
 
 ## Classic and Wizard Modes
 
-When you start Particle Park Pro, you are presented with options for Classic and Wizard modes. Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Particle Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
+Now let's get into using the editor to create particle effects. When you start Particle Park Pro, you are presented with options for Classic and Wizard modes. Classic is reminiscent of the old particle editor's layout. You have three areas for Preview, Effect Emitters, and the Emitter Properties. The size of these panels can be adjusted by dragging the borders between them.
 
 Wizard mode takes a different approach. The preview takes the main focus at the top while the rest of the panels can be paged through the carousel at the bottom. This is useful for maximizing the available space and presenting the workflow in a step by step fashion.
 
@@ -26,7 +26,9 @@ For the remainder of this tutorial, we'll use the Classic mode of the editor.
 
 The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out. Click the reset button to restore the zoom and reset the camera position.
 
-Right click repositions the effect. Keep in mind that not all emitters are continuous. You'll have to right click to restart the effect. You can hold right click to repeat the effect.
+Right click re-positions the effect. This is not the same panning the camera. Notice the flame trail.
+
+The default effect plays repeatedly because the "Continuous" option is selected. For emitters that are not continuous, you'll have to right click the preview to restart. You can also hold right click to repeat the effect as if it were continuous.
 
 Click the settings button to open the preview settings. There are options to show a grid, the x/y axes, change background color, and even add a background image to show behind your particle effect. The image is resizeable. You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
 
