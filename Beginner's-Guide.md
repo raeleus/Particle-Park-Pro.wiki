@@ -40,7 +40,7 @@ Change this color to alter the preview background. This may be important to see 
 * **Statistics**  
 Enabling statistics shows text in the bottom left that details the editor FPS and the particle count. Max is a measure of the maximum particle count recorded in the last 5 seconds. The percentage indicates how much of the particle duration has been completed.
 * **Preview image**  
-An effect might look good on this black background, but what will it look like in your game? Select a preview image by clicking the button, then select a screenshot or mockup of your game level.
+An effect might look good on this black background, but what will it look like in your game? Select a preview image by clicking the button, then select a screenshot or mockup of your game level. The preview is resizable. Check "Show resize interface" and drag the handles to size it appropriately.
 * **Render Grid**  
 Enabling the render grid draws major and minor gridlines underneath the particle effect. You can change the spacing and color of the grid. This allows you to judge distances better.
 * **Axes**  
@@ -54,11 +54,13 @@ Now to the actual work of making a particle effect. Effects are composed of emit
 
 ### Emitters
 
-Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list. The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete, select an emitter and click the delete button or simply drag it off of the list.
+Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list and typing a new name.
+
+The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete it, select an emitter and click the delete button or simply drag it off of the list.
 
 ### Emitter Properties
 
-The emitter properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by click the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature in the emitter entirely.
+Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by click the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
 
 #### Choosing the right images
 
