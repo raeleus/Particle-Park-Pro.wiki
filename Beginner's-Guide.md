@@ -38,11 +38,13 @@ Change this to make the particle effect render faster or slower. This is a great
 * **Background color**  
 Change this color to alter the preview background. This may be important to see what your particle effect looks like in different circumstances.
 * **Statistics**  
+Enabling statistics shows text in the bottom left that details the editor FPS and the particle count. Max is a measure of the maximum particle count recorded in the last 5 seconds. The percentage indicates how much of the particle duration has been completed.
+* **Statistics**  
 
 * **Render Grid**  
-
+Enabling the render grid draws major and minor gridlines underneath the particle effect. You can change the spacing and color of the grid. This allows you to judge distances better.
 * **Axes**  
-
+This enables lines to show the x and y axes. Again this good for judging distances and orienting your perspective when you move the camera around.
 * **Shading**  
 You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
 
