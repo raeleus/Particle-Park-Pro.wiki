@@ -39,8 +39,8 @@ Change this to make the particle effect render faster or slower. This is a great
 Change this color to alter the preview background. This may be important to see what your particle effect looks like in different circumstances.
 * **Statistics**  
 Enabling statistics shows text in the bottom left that details the editor FPS and the particle count. Max is a measure of the maximum particle count recorded in the last 5 seconds. The percentage indicates how much of the particle duration has been completed.
-* **Statistics**  
-
+* **Preview image**  
+An effect might look good on this black background, but what will it look like in your game? Select a preview image by clicking the button, then select a screenshot or mockup of your game level.
 * **Render Grid**  
 Enabling the render grid draws major and minor gridlines underneath the particle effect. You can change the spacing and color of the grid. This allows you to judge distances better.
 * **Axes**  
