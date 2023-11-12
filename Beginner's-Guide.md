@@ -74,6 +74,10 @@ If you want to go back to the default ball image, simply click the "Default" but
 
 #### Spawning particles
 
+You have the images. Now let's control when these particles are created.
+
+"Duration" describes how long your emitter is going to emit particles. "Life" describes how long each one of those particles is going to live. Many of the proceeding options that change values over time are going to operate in the span of the emitter's duration or during the particle's life. The quick way to tell the difference is to look at the graphs for each an read the label.
+
 #### Size
 
 ## Exporting and implementing in your libGDX game
