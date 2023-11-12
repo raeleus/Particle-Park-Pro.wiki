@@ -31,14 +31,20 @@ Right click re-positions the effect. This is not the same panning the camera. No
 The default effect plays repeatedly because the "Continuous" option is selected. For emitters that are not continuous, you'll have to right click the preview to restart. You can also hold right click to repeat the effect as if it were continuous.
 
 Click the settings button to open the preview settings. There are many available options:
-* Pixels per meter 
-test
-* Delta multiplier
-* Background color
-* Statistics
-* Render Grid
-* Axes
-* Shading You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
+* **Pixels per meter**  
+If your game does not use pixels for world units, change the PPM here to match the units in your world. This ensures that your particle isn't too large or small when you include it in your game.
+* **Delta multiplier**  
+Change this to make the particle effect render faster or slower. This is a great way to see the finer details of your effect.
+* **Background color**  
+Change this color to alter the preview background. This may be important to see what your particle effect looks like in different circumstances.
+* **Statistics**  
+
+* **Render Grid**  
+
+* **Axes**  
+
+* **Shading**  
+You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
 
 ## The components of a particle effect
 
