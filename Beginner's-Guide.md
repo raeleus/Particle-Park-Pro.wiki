@@ -94,7 +94,7 @@ Imagine you want your emitter to start slow, go fast, then slow down again inste
 
 You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
 
-Min count in is a little weird. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
+Min count is a little peculiar. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
 
 #### Spawn Position and Shape
 
@@ -110,6 +110,8 @@ Using relative values is an important technique to use with **Rotation**. This c
 
 #### Movement
 
+Do not confuse rotation with **Angle**. Angle determines what direction the particle moves. If we want the particle to move to the right, set the value to 0. Up is 90, left is 180, and 270 is down. You can use the graph to make the particles turn over time. You can do similar tricks with relative as seen above.
 
+**Velocity** controls how fast the particles move in the given angle. Velocity is closely tied to angle, but what if you want the particles to fall down as if affected by gravity. You'd think "Gravity" 
 
 ## Exporting and implementing in your libGDX game
