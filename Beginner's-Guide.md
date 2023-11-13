@@ -102,6 +102,8 @@ So far, the particles have been emanating from the point where we right clicked 
 
 A more advanced way to do that is to set the **Spawn Shape**. There are several shapes to choose from. Point is the normal spawning shape. Square is similar to the previous technique. However, you can change the shape over time. Line is similar, but it's just a line from the origin to the relative coordinates specified. Ellipse adds a couple more options. Edges makes the particles spawn on the outer edge of the shape only. Side determines if the top or bottom of the shape edges will be used.
 
-#### Size
+#### Size and Rotation
+
+**Size** controls the width and height of particles in world units. By default you can modify both the x and y scale at the same time. Click "Split X and Y" to edit them separately. One checkbox that we've been ignoring is the "Relative" checkbox. Say you have graph going from low to high. This basically says that it starts at 60 and ends at 60. Clicking the "Relative" checkbox instead means that the high is added to the low. Now it's going from 60 to 120. Why not just make the values 60 and 120 directly? This is important to implement when you're using randomization. Setting the low to a range from 0 to 60 means that each particle will start at a random value up to 60. With "Relative" activated, it will grow to a size 60 more than this initial value. With "Relative" unchecked, it will grow to exactly 60 no matter what value it started as.
 
 ## Exporting and implementing in your libGDX game
