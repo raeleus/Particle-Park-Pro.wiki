@@ -64,7 +64,15 @@ Clicking an emitter in the Effect Emitters list makes it the selected emitter. I
 
 #### Options
 
-Before we get into the rest of the properties
+Before we get into the rest of the properties, we should go over the available options.
+
+Attached
+Additive
+
+* **Behind**  
+Behind is a property that is not actively used in libGDX. It has been carried over from old editor to Particle Park Pro for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
+
+* **Continuous**
 
 #### Choosing the right images
 
