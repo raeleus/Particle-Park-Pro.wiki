@@ -1,4 +1,4 @@
-Learn how to create a basic particle effect by following this guide!
+Learn how to create a particle effects by following this guide!
 
 ## What makes a good particle effect?
 
@@ -26,7 +26,7 @@ For the remainder of this tutorial, we'll use the Classic mode of the editor.
 
 The camera in the preview is fully controllable. Click and drag within the preview to pan the camera. Use the scroll wheel or click the zoom buttons to zoom in and out. Click the reset button to restore the zoom and reset the camera position.
 
-Right click re-positions the effect. This is not the same panning the camera. Notice the flame trail as you drag the right mouse button.
+Right click re-positions the effect. This is not the same as panning the camera. Notice the flame trail as you drag the right mouse button.
 
 The default effect plays repeatedly because the "Continuous" option is selected. For emitters that are not continuous, you'll have to right click the preview to restart. You can also hold right click to repeat the effect as if it were continuous.
 
@@ -36,7 +36,7 @@ If your game does not use pixels for world units, change the PPM here to match t
 * **Delta multiplier**  
 Change this to make the particle effect render faster or slower. This is a great way to see the finer details of your effect.
 * **Background color**  
-Change this color to alter the preview background. This may be important to see what your particle effect looks like in different circumstances.
+Change this color to alter the preview background. This may be important to change so you can see what your particle effect looks like in different circumstances.
 * **Statistics**  
 Enabling statistics shows text in the bottom left that details the editor FPS and the particle count. Max is a measure of the maximum particle count recorded in the last 5 seconds. The percentage indicates how much of the particle duration has been completed.
 * **Preview image**  
@@ -46,7 +46,7 @@ Enabling the render grid draws major and minor gridlines underneath the particle
 * **Axes**  
 This enables lines to show the x and y axes. Again this good for judging distances and orienting your perspective when you move the camera around.
 * **Shading**  
-You can apply a shader as well, but particle effects that are dependent on specialized shaders to function are best tested in your own app.
+You can apply a shader as well, but specialized particle effects that are dependent on specialized shaders to function are best tested in your own app.
 
 ## The components of a particle effect
 
