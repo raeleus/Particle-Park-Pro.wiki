@@ -84,7 +84,7 @@ You have the images. Now let's control how these particles are created.
 
 These values are defined in milliseconds. So if you want an emitter to last 4 seconds, type 4000 as the duration. That would be 4 seconds every time you start the particle effect. What if you want some variety? Sometimes it'll be 2 seconds long? At other times 5 seconds? You can define a range by clicking the expand button. Enter the minimum and maximum values. A random value will be chosen between these two numbers every time you run the effect.
 
-Perhaps you don't want the emitter to start right way. Set a **Delay**. Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
+Perhaps you don't want the emitter to start right way. Set a **Delay** (available from the add property menu). Using this in conjunction with duration can help chain multiple emitters together to make it appear as if one emitter happens after another.
 
 **Emission** sets how many particles are created per second. A higher number means more particles are generated over time. You can set a range here if you want. A range means that you'll have a different emission every time the particle effect is run. But what's the meaning of this high and low? This is to change the emission value over time.
 
@@ -94,7 +94,13 @@ Imagine you want your emitter to start slow, go fast, then slow down again inste
 
 You've generated a lot of particles. 2000 active particles is a bit excessive. You can use **Count** property to restrict how many particles can exist at a time. Set the max to 200. Be careful with this setting though. An extreme difference between the natural count and the maximum count will result in your emission looking spotty over time.
 
-Min count in is a little weird. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1. It artificially increases the particle count until it's within the range.
+Min count in is a little weird. Normally this particle generates 1 particle per second. If you increase the min count to 10 it will create 10 particles instead of 1. It artificially increases the particle count until it's within the range. This actually might be useful if you need an effect to be full right away instead of building up to capacity.
+
+#### Spawn Position and Shape
+
+So far, the particles have been emanating from the point where we right clicked the preview. You can offset that point by changing the **X and Y Offset**. That's helpful when you want to attach a particle affect to a character or object, but its origin is not the center of the image. Another trick is to randomize the offset which will create a rectangular area where the particles will generate.
+
+A more advanced way to do that is to set the **Spawn Shape**. There are several shapes to choose from. Point is the normal spawning shape. Square is similar to the previous technique. However, you can change the shape over time. Line is similar, but it's just a line from the origin to the relative coordinates specified. Ellipse adds a couple more options. Edges makes the particles spawn on the outer edge of the shape only. Side determines if the top or bottom of the shape edges will be used.
 
 #### Size
 
