@@ -46,7 +46,7 @@ Enabling the render grid draws major and minor gridlines underneath the particle
 * **Axes**  
 This enables lines to show the x and y axes. Again this is good for judging distances and orienting your perspective when you move the camera around.
 * **Shading**  
-You can apply a shader as well, but specialized particle effects that are dependent on specialized shaders to function are best tested in your own app.
+You can apply a shader as well, but specialized particle effects that are dependent on specific shaders to function are best tested in your own app.
 
 ## The components of a particle effect
 
