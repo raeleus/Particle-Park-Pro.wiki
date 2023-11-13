@@ -32,4 +32,4 @@ See the [Beginner's Guide](https://github.com/raeleus/Particle-Park-Pro/wiki/Beg
 
 ### Particles In-Depth
 
-See the In-Depth Guide to learn all the aspects of Particle Park Pro
+See the [In-Depth Guide](https://github.com/raeleus/Particle-Park-Pro/wiki/In%E2%80%90Depth-Guide) to learn all the aspects of Particle Park Pro
