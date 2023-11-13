@@ -50,21 +50,21 @@ You can apply a shader as well, but specialized particle effects that are depend
 
 ## The components of a particle effect
 
-Now to the actual work of making a particle effect. Effects are composed of emitters. Think of these as layers. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles.
+Now to the actual work of making a particle effect. Effects are composed of emitters. You can think of these as layers like in a photo editing software. These are displayed one on top of the other. Each of these emitters is made up of properties which describe the behavior of the emitter and its particles.
 
 ### Emitters
 
 Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list and typing a new name.
 
-The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete it, select an emitter and click the delete button or simply drag it off of the list.
+The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete one, select an emitter and click the delete button or simply drag it off of the list.
 
 ### Emitter Properties
 
-Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by click the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
+Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by clicking the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
 
 #### Options
 
-Before we get into the rest of the properties.
+Before we get into the rest of the properties
 
 #### Choosing the right images
 
