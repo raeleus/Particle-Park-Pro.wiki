@@ -72,7 +72,8 @@ Additive
 * **Behind**  
 Behind is a property that is not actively used in libGDX. It has been carried over from old editor to Particle Park Pro for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
 
-* **Continuous**
+* **Continuous**  
+A continuous particle effect will loop endlessly until you stop it manually. It is common practice to enable continuous while you're editing the effect.
 
 #### Choosing the right images
 
