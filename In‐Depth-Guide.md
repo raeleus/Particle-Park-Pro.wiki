@@ -44,7 +44,7 @@ An effect might look good on this black background, but what will it look like i
 * **Render Grid**  
 Enabling the render grid draws major and minor gridlines underneath the particle effect. You can change the spacing and color of the grid. This allows you to judge distances better.
 * **Axes**  
-This enables lines to show the x and y axes. Again this good for judging distances and orienting your perspective when you move the camera around.
+This enables lines to show the x and y axes. Again this is good for judging distances and orienting your perspective when you move the camera around.
 * **Shading**  
 You can apply a shader as well, but specialized particle effects that are dependent on specialized shaders to function are best tested in your own app.
 
