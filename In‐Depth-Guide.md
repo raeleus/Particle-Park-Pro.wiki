@@ -127,7 +127,7 @@ Using relative values is an important technique to use with **Rotation**. This c
 
 Do not confuse rotation with **Angle**. Angle determines what direction the particle moves. If we want the particle to move to the right, set the value to 0. Up is 90, left is 180, and 270 is down. You can use the graph to make the particles turn over time. You can do similar tricks with relative as seen above.
 
-**Velocity** controls how fast the particles move in the given angle. Velocity is closely tied to angle, but what if you want the particles to fall down as if affected by gravity. You'd think "Gravity" 
+**Velocity** controls how fast the particles move in the given angle. Velocity is closely tied to angle, but what if you want the particles to fall down as if affected by gravity? You would not be incorrect in choosing the **Gravity** property, but it's a slight misnomer. Gravity in the real world is typically defined as meters per second per second. In libGDX particles, gravity is defined only as units per second. It's missing the other per second. What does that mean?
 
 #### Tint and Transparency
 
