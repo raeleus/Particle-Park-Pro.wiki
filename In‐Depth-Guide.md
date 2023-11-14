@@ -83,13 +83,13 @@ Pre-multiplied Alpha is an alternative blending mode that expects RGB values to 
 
 #### Choosing the right images
 
-One particular emitter property of note is the images property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
+One emitter property of note is the images property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
 
 You can click "Add" and select one of these images to add it to the list. Because the sprite mode is set to single, only the first image in the list is used. You can reorder the list with the buttons or by dragging and dropping to make your chosen image the first one. You can also just delete the images you don't intend on using.
 
 Changing the sprite mode to random means that every particle that is created will use a random image from this list. Animated will play these images one after the other over the lifespan of the particle. Using these modes will help create variety and achieve interesting visual effects.
 
-If you want to go back to the default ball image, simply click the "Default" button. Keep in mind that if your game uses pre-multiplied alpha for rendering, you need to use pre-multiplied alpha images. That's why there is an option to include a PMA default. However, this is usually handled by your TexturePacker and you can safely ignore this. See the [TexturePacker settings](https://libgdx.com/wiki/tools/texture-packer#settings) for more details.
+If you want to go back to the default ball image, simply click the "Default" button. If you have enabled the pre-multiplied alpha option, click the Default PMA button.
 
 #### Spawning particles
 
