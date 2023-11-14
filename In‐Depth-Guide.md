@@ -129,4 +129,6 @@ Do not confuse rotation with **Angle**. Angle determines what direction the part
 
 **Velocity** controls how fast the particles move in the given angle. Velocity is closely tied to angle, but what if you want the particles to fall down as if affected by gravity. You'd think "Gravity" 
 
+#### Tint and Transparency
+
 ## Exporting and implementing in your libGDX game
