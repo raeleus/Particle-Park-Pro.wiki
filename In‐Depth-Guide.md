@@ -78,7 +78,8 @@ Behind is a property that is not actively used in libGDX. It has been carried ov
 * **Continuous**  
 A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to click the preview.
 
-
+* **Pre-multiplied Alpha**
+See https://web.archive.org/web/20160311211957/http://blogs.msdn.com/b/shawnhar/archive/2009/11/06/premultiplied-alpha.aspx
 
 #### Choosing the right images
 
