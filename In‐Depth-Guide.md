@@ -54,7 +54,7 @@ Now to the actual work of making a particle effect. Effects are composed of emit
 
 ### Emitters
 
-Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list and typing a new name.
+Particle Park Pro lists the emitters of the effect in the top left of the interface. In a new project, you should see the default flame. You can create a new emitter by clicking the "new" button. Rename it by clicking the entry in the list and typing a new name. You can also duplicate an existing emitter.
 
 The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete one, select an emitter and click the delete button or simply drag it off of the list.
 
@@ -64,16 +64,18 @@ Clicking an emitter in the Effect Emitters list makes it the selected emitter. I
 
 #### Options
 
-Before we get into the rest of the properties, we should go over the available options.
+Before we get into the rest of the properties, we should go over the available options. Options are found at the end of the list.
 
-Attached
+* **Attached**
+When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they're at and do not follow the particle effect's position. This is not good for a thruster effect that should closely follow a rocket. When you select attached, it sticks to the rocket.
+
 Additive
 
 * **Behind**  
 Behind is a property that is not actively used in libGDX. It has been carried over from old editor to Particle Park Pro for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
 
 * **Continuous**  
-A continuous particle effect will loop endlessly until you stop it manually. It is common practice to enable continuous while you're editing the effect so you can see what it looks like without having to click the preview.
+A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to click the preview.
 
 #### Choosing the right images
 
