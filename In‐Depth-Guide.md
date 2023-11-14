@@ -66,16 +66,19 @@ Clicking an emitter in the Effect Emitters list makes it the selected emitter. I
 
 Before we get into the rest of the properties, we should go over the available options. Options are found at the end of the list.
 
-* **Attached**
-When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they're at and do not follow the particle effect's position. This is not good for a thruster effect that should closely follow a rocket. When you select attached, it sticks to the rocket.
+* **Attached**  
+When you right click and drag on the preview with the default particle effect, you'll see a trail of flame particles left behind. That's because the particles stay where they spawn at and do not follow the particle effect's position. Although this is a neat effect, this is not good for a thruster that should closely follow a rocket. When you select attached, it sticks to the particle effect and rocket.
 
-Additive
+* **Additive**
+Additive blending is a technique to combine overlapping colors to approach white. For example, the default flame effect uses additive blending to make the fire look really hot in the middle where all the particles overlap. The unfortunate thing is that this technique requires the background to be dark. It does not look that good when it's on a light background. Activate this option where it's appropriate.
 
 * **Behind**  
 Behind is a property that is not actively used in libGDX. It has been carried over from old editor to Particle Park Pro for posterity. You can possibly reference this value when you create the particle effect in code, but it does not do anything in the particle system directly.
 
 * **Continuous**  
 A continuous particle effect will loop endlessly until you stop it manually. Continuous is good for a fireplace flame. Continuous is not good for an explosion or firework that fizzles out quickly. Even if you are making a particle that is not continuous, it is common practice to enable continuous temporarily while you're editing the effect so you can see what it looks like without having to click the preview.
+
+
 
 #### Choosing the right images
 
