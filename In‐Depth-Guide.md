@@ -160,11 +160,18 @@ The editor automatically checks GitHub to see if there is a new version of Parti
 This app presumes that the extension for all particle effects is ".p". This is not exactly standardized within libGDX, so you are free to name your files with whatever extension you please. In that case, disable this option.
 
 * **UI Scale**
-This app was created with the default pixel density of a standard 1920x1080 screen in mind. If you are using a 4K monitor or any similar 
+This app was created with the default pixel density of a standard 1920x1080 screen in mind. If you are using a 4K or similar setup, you may want to change the UI scale so that it's large enough to see clearly. When you select a size, click apply. You'll have to click again to approve the new size, otherwise it will reset to the previous value.
 
 * **Keyboard Shortcuts**
+Keyboard shortcuts for undo/redo and the like are provided for convenience. Open the shortcuts menu, then click the field for the shortcut you want to modify. Press any key combination. All keyboard keys are viable along with the modifiers control, shift, alt, and command on mac computers. If there is a conflict, the affected shortcuts will turn red. Press escape while setting a key combination to clear the shortcut.
+
 * **Open Preferences Directory**
+This will open the directory that stores the preferences file for the app. This is the default path for all libGDX games and apps. Find the file "Particle Park Pro". You may modify this file or delete it entirely if the app is not functioning correctly.
+
 * **Open Log Directory**
+
+This will open the default log directory. Particle Park Pro will save a log file whenever the app crashes or if it can't open/save a file. You can see the last saved log file in this directory.
+
 * **Reset to Defaults**
 * **Open GitHub Page**
 
