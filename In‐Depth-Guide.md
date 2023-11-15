@@ -83,7 +83,7 @@ Pre-multiplied Alpha is an alternative blending mode that expects RGB values to 
 
 #### Choosing the right images
 
-One emitter property of note is the images property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
+One emitter property of note is the **Images** property. You are provided a basic, spherical image by default which will work fine for all of your basic effects. The best effects are achieved with using unique images to give it a sort of texture. Check out the sample images provided with the project to get a better idea.
 
 You can click "Add" and select one of these images to add it to the list. Because the sprite mode is set to single, only the first image in the list is used. You can reorder the list with the buttons or by dragging and dropping to make your chosen image the first one. You can also just delete the images you don't intend on using.
 
