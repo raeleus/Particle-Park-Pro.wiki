@@ -58,6 +58,8 @@ Particle Park Pro lists the emitters of the effect in the top left of the interf
 
 The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete one, select an emitter and click the delete button or simply drag it off of the list.
 
+If you previously saved a particle effect, you can open it with the "Open" button. All the emitters of the effect will be loaded. What if you want to combine effects? Very simply use the "Merge" button to keep all of your existing emitters and load the new ones.
+
 ### Emitter Properties
 
 Clicking an emitter in the Effect Emitters list makes it the selected emitter. Its properties are shown on the right side. These describe the behavior and appearance of the emitter and the particles it creates. There is a selection of default emitters that are always visible. You can add or remove optional emitters by clicking the properties button and check marking which ones to include. Note that unchecking a property doesn't just hide that option. It disables that feature entirely.
@@ -141,7 +143,11 @@ Transparency is very similar, though you'll use a graph to modify the timeline v
 
 ## Exporting and implementing in your libGDX game
 
+To save the particle effect, click the "Save" button. You will be prompted to choose a file. It will then copy your image files to the directory and create a text file. You can open this file in Particle Park Pro to make changes in the future. If your particle effect is ready to be implemented in your game, copy the file and the images into the assets folder of your libGDX project.
 
+See the article on using [2D particle effects](https://libgdx.com/wiki/graphics/2d/2d-particleeffects) in libGDX. Although Particle Park Pro exports a file and all of your individual images, the responsible thing to do is to combine those images in a texture atlas. This is important to make sure your game runs smoothly.
+
+Once you have a decent amount of experience making particle effects, try modifying the emitters during runtime. Some visual effects can only be believable if they react to what's going on in the screen.
 
 ## Settings
 
@@ -169,10 +175,10 @@ Keyboard shortcuts for undo/redo and the like are provided for convenience. Open
 This will open the directory that stores the preferences file for the app. This is the default path for all libGDX games and apps. Find the file "Particle Park Pro". You may modify this file or delete it entirely if the app is not functioning correctly.
 
 * **Open Log Directory**
-
 This will open the default log directory. Particle Park Pro will save a log file whenever the app crashes or if it can't open/save a file. You can see the last saved log file in this directory.
 
 * **Reset to Defaults**
+This option will reset all options to their default values.
+
 * **Open GitHub Page**
-
-
+This will open the GitHub page for the app. You may find 
