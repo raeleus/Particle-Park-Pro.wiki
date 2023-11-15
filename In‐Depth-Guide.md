@@ -141,6 +141,31 @@ Transparency is very similar, though you'll use a graph to modify the timeline v
 
 ## Exporting and implementing in your libGDX game
 
+
+
 ## Settings
+
+The settings menu can be accessed from clicking the cog button in the lower right. These options affect the editor and not the preview display. Click the settings button in the preview to change those options.
+
+* **Maximum Undos**  
+To prevent the app from using too much memory, a limit must be set to the maximum number of undos that the app keeps in its history.
+
+* **Open to screen**
+The default screen that the app opens to. If you checkmarked "Remember my choice" in the welcome screen, your choice is reflected here.
+
+* **Check for updates**
+The editor automatically checks GitHub to see if there is a new version of Particle Park Pro available every time the app is openedwhen this option is selected. This enables a clickable link in the lower left that would take you to the downloads page.
+
+* **Presume file extension is .p**
+This app presumes that the extension for all particle effects is ".p". This is not exactly standardized within libGDX, so you are free to name your files with whatever extension you please. In that case, disable this option.
+
+* **UI Scale**
+This app was created with the default pixel density of a standard 1920x1080 screen in mind. If you are using a 4K monitor or any similar 
+
+* **Keyboard Shortcuts**
+* **Open Preferences Directory**
+* **Open Log Directory**
+* **Reset to Defaults**
+* **Open GitHub Page**
 
 
