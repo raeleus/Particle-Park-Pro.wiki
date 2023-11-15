@@ -135,6 +135,6 @@ If gravity is vertical, then **Wind** is horizontal. Using it in combination wit
 
 #### Tint and Transparency
 
-Tint changes color of the particle. As with all tinting in libGDX
+Tint changes the color of the particle. As with all tinting in libGDX, it works best with a white image. Shades of gray and transparency are okay for variation and texture, but tinting does not work at all with black. You can click the node to bring up the color picker. Use a color swatch or mix your own color. You can save your own custom colors for use later by clicking the add button.
 
 ## Exporting and implementing in your libGDX game
