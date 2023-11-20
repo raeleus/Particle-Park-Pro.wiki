@@ -60,7 +60,7 @@ The order of the emitters is important. The emitters at the top of the list are 
 
 If you want to open a previously saved particle effect, you can open it with the "Open" button. All the emitters of the effect will be loaded. What if you want to combine emitters with your existing effect? Very simply use the "Merge" button to keep all of your existing emitters and load the new ones.
 
-You may want to use a prebuilt template to start a new effect. Click the template button. Blank gives you a clean slate with no added options.
+You may want to use a prebuilt template to start a new effect. Click the template button. Blank gives you a clean slate with no added options. That can actually be tedious to work with, so use another template that closely resembles the effect you want to make. Each one tries to highlight different techniques that can achieve some extraordinary results.
 
 ### Emitter Properties
 
