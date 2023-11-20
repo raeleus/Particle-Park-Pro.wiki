@@ -58,7 +58,9 @@ Particle Park Pro lists the emitters of the effect in the top left of the interf
 
 The order of the emitters is important. The emitters at the top of the list are drawn first and the rest get drawn on top of them. You can click the buttons to move the selected emitter up/down or use drag and drop to rearrange them. To delete one, select an emitter and click the delete button or simply drag it off of the list.
 
-If you previously saved a particle effect, you can open it with the "Open" button. All the emitters of the effect will be loaded. What if you want to combine effects? Very simply use the "Merge" button to keep all of your existing emitters and load the new ones.
+If you want to open a previously saved particle effect, you can open it with the "Open" button. All the emitters of the effect will be loaded. What if you want to combine emitters with your existing effect? Very simply use the "Merge" button to keep all of your existing emitters and load the new ones.
+
+You may want to use a prebuilt template to start a new effect. Click the template button. Blank gives you a clean slate with no added options.
 
 ### Emitter Properties
 
