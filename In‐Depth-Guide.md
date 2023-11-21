@@ -183,4 +183,4 @@ This will open the default log directory. Particle Park Pro will save a log file
 This option will reset all options to their default values.
 
 * **Open GitHub Page**
-This will open the GitHub page for the app. You may find 
+This will open the GitHub page for the app. You will find downloadable resources and wiki articles including this one.
