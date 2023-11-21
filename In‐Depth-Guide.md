@@ -6,7 +6,7 @@ It's very easy to go overboard with particles. Particles aren't too expensive on
 
 ### Does it have to be a particle effect?
 
-Particle effects have the benefit of being randomly generated. No two runs of an effect are going to look exactly the same. For some games that's ideal. If you can get away with just using a sprite or an animation, however, you'll save yourself a few draw calls. In fact, if you're hand drawing an animation frame by frame you can realize some impressive visuals impossible to replicate with particles. Plus, some games just don't look good with particles. The artistic styles might not match.
+Particle effects have the benefit of being randomly generated. No two runs of an effect are going to look exactly the same. For certain games that's ideal. If you can get away with just using a sprite or an animation, however, you'll save yourself a few draw calls. In fact, if you're hand drawing an animation frame by frame you can realize some impressive visuals impossible to replicate with particles. Plus, some games just don't look good with particles. The artistic styles might not match.
 
 ### What story is the particle effect going to tell?
 
