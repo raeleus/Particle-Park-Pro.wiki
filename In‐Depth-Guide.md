@@ -18,7 +18,7 @@ Now let's get into using the editor to create particle effects. When you start P
 
 Wizard mode takes a different approach. The preview takes the main focus at the top while the rest of the panels can be paged through the carousel at the bottom. This is useful for maximizing the available space and presenting the workflow in a step by step fashion.
 
-You can switch between these modes at any time by clicking the home button, then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open Particle Park Pro.
+You can switch between these modes at any time by clicking the home button, then selecting the mode you want to use. You will continue to edit the same particle effect that you've been working on. You can select "remember my choice" to automatically open to your preferred mode next time you open Particle Park Pro. If you want to switch modes quickly while you are working, press the key-combination Ctrl+TAB.
 
 ## Controlling the preview
 
