@@ -2,7 +2,7 @@ Learn how to create a particle effects by following this guide!
 
 ## What makes a good particle effect?
 
-It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're going to see a slowdown. A successful particle effect can achieve its visual objective with a minimal amount of particles. Ask yourself the following questions:
+It's very easy to go overboard with particles. Particles aren't too expensive on their own since they are automatically pooled and can benefit from using a TextureAtlas. However, if your explosion consists of a thousand particles and you're creating explosions all over the screen, you're going to see a slowdown. A successful particle effect can achieve its visual objective with a minimal amount of particles. Ask yourself the following questions:
 
 ### Does it have to be a particle effect?
 
